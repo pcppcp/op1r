@@ -426,7 +426,7 @@ version. The firmware content is still verified identical, and `--accept-recompr
 | | SHA-256 |
 |---|---|
 | input `op1_246.op1` (original R246) | `c5315218f825f143b415ca554516541898abee843d3a236df0b54c04e1fb13a9` |
-| output (reference build, all plugins) | `025831b1cbf35b0a7f4a72d3c1b55753f6b3c12ae1fb3a912230291faf5f6c24` (also `python3 patch_op1.py --info`) |
+| output (reference build, all plugins) | `9e87f43a40ae7dc92bc322bccfe4f7732c17387f8dc13de030e5f9993f3cc302` (also `python3 patch_op1.py --info`) |
 
 Install the result like any OP-1 update (bootloader update mode). The bootloader is not modified, so the
 original `op1_246.op1` can be flashed back; restore the stock sounds with it, and don't go back to an op1r below 54

@@ -3,6 +3,23 @@
 Newest first. Each entry lists the changes since the previous push and the output checksum of
 `patch_op1.py` for that version. The input is always the original R246 image.
 
+## 2026-11-30 12:45 — op1r 78
+
+Output `9e87f43a40ae7dc92bc322bccfe4f7732c17387f8dc13de030e5f9993f3cc302` (all plugins)
+
+### New
+- **TILT LFO** (by ESC_CODE, from his One-To-Many set): five LFOs in one. Speed (ms or tempo sync), TILT spreads their
+  rates, ROT their phases, MOD moves both. Each LFO has its own wave, depth, an instrument or envelope knob and an FX
+  knob as targets. Shift + turn: the overview and pages A to E. Choose it with Shift + T4 (synth or drum).
+- **TWIST LFO** (ESC_CODE, One-To-Many): the same five lanes; RANDOM morphs them from the wave (A) to smooth random (E),
+  FOLD folds them.
+- **STEFAN**: as on the stock tape, Shift + < / > with a loop set schedules the loop range before / after the current
+  one (again: further), shown in grey; it takes over when the loop ends, or at once with PLAY.
+
+### Improved
+- **Delayed, Pitch Delay, Bubbler** now show ESC_CODE's original screens (with his permission): the running girl and
+  her clock, the two children, the boy with his bubbles, all moving with the knobs.
+
 ## 2026-11-26 12:30 — op1r 77
 
 Output `025831b1cbf35b0a7f4a72d3c1b55753f6b3c12ae1fb3a912230291faf5f6c24` (all plugins)
