@@ -3,6 +3,20 @@
 Newest first. Each entry lists the changes since the previous push and the output checksum of
 `patch_op1.py` for that version. The input is always the original R246 image.
 
+## 2026-12-02 13:45 — op1r 79
+
+Output `6eb22f14dd1436180747c5c24c98c9bed0145274c69e447f2068dfc4f4e70813` (all plugins)
+
+### New
+- **Heaven's Gates LFO** (`hvnsg8s`, by lessavyfav): a patterned trance gate, 30 patterns plus your own edited steps,
+  depth, shape, width, swing and a second destination. Choose it with Shift + T4 (synth or drum).
+- **Sketch+ sequencer** (`sketchplus`, by lessavyfav): draw lines with the encoders or by tilting the OP-1, erase,
+  quantize TIME and PITCH from 0 to 100 % without losing the drawing, shake to clear. Shift + SEQ, then sketchplus.
+
+### Fixed
+- Shift + T1 / T3 / T4 shortly after boot could crash with a misaligned access (the type list's titles were set
+  before its page was loaded).
+
 ## 2026-11-30 12:45 — op1r 78
 
 Output `9e87f43a40ae7dc92bc322bccfe4f7732c17387f8dc13de030e5f9993f3cc302` (all plugins)
