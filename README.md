@@ -197,6 +197,8 @@ with:
   right side fades the volume out, shaking adds vibrato (the angle at the key press is "home"). Blue pitch range,
   green timbre, white vibrato, red volume tilt; presses: dead zone, tilt for the full range, vibrato rate. Its
   screen (graphics by DAN76/Rackes) is a satellite dish that turns with the tilt (dials and sliders show the knobs and page-2 values)
+- **bitsy** FX (by lessavyfav): a lo-fi delay whose read head runs through AND / OR / XOR / MSK logic gates
+- **woof** FX (by lessavyfav): overdrive, distortion and fuzz in seven models, stereo on the master
 - **sketchplus** (Sketch+, by lessavyfav): a drawn sequencer after the stock Sketch, any number of lines, an eraser,
   tilt drawing and a non-destructive TIME / PITCH quantizer
 - **hvnsg8s** LFO (Heaven's Gates, by lessavyfav): a patterned trance gate with editable steps; choose it with Shift + T4
@@ -429,7 +431,7 @@ version. The firmware content is still verified identical, and `--accept-recompr
 | | SHA-256 |
 |---|---|
 | input `op1_246.op1` (original R246) | `c5315218f825f143b415ca554516541898abee843d3a236df0b54c04e1fb13a9` |
-| output (reference build, all plugins) | `6eb22f14dd1436180747c5c24c98c9bed0145274c69e447f2068dfc4f4e70813` (also `python3 patch_op1.py --info`) |
+| output (reference build, all plugins) | `f9544025cbccda2d0000b9646f38790f4c3c36fb4b2ce79127b63b7a33f60888` (also `python3 patch_op1.py --info`) |
 
 Install the result like any OP-1 update (bootloader update mode). The bootloader is not modified, so the
 original `op1_246.op1` can be flashed back; restore the stock sounds with it, and don't go back to an op1r below 54
@@ -451,7 +453,7 @@ See [CHANGELOG.md](CHANGELOG.md) for what changed between versions.
 - **Hundekraft**: the moai and reactor synth plugins and the rackverb FX (from hundekraft 3.2.3); the patch-job / sampler-preset fixes (op1r 54, from kennel 3.1.4); the sample-exact clouds optimisation (op1r 43); the Blackfin kernels of clouds, nostromo,
   granular, brassophone, arc and mixtur and the reverb speed-up (op1r 47)
 - **AiAAAA**: the vapora synth plugin
-- **lessavyfav**: the Heaven's Gates LFO and the Sketch+ sequencer (GPL-3.0, ports of their kennel features)
+- **lessavyfav**: the Heaven's Gates LFO, the Sketch+ sequencer and the bitsy and woof FX (GPL-3.0, ports of their kennel features)
 - **Nola Drift**: the bloodmoon synth plugin (via hundekraft 3.2.3)
 - **Anthony Berg**: the dots synth engine locks, tape easy bounce
 - **Serhii Tonkoshkuryk**: blot's TB-303 ladder (Open303 port)

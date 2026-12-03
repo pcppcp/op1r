@@ -3,6 +3,27 @@
 Newest first. Each entry lists the changes since the previous push and the output checksum of
 `patch_op1.py` for that version. The input is always the original R246 image.
 
+## 2026-12-03 17:02 — op1r 80
+
+Output `f9544025cbccda2d0000b9646f38790f4c3c36fb4b2ce79127b63b7a33f60888` (all plugins)
+
+### New
+- **BITSY** FX (by lessavyfav): a lo-fi delay that plays your sound back out of order, its read position wired
+  through AND, OR, XOR and MSK gates.
+- **WOOF** FX (by lessavyfav): overdrive, distortion and fuzz, seven models from tape grit to a choking feedback loop,
+  with Pippi the dog barking the wave. Stereo on the master.
+
+### Improved
+- **Type lists** (instruments, FX, LFOs, drums): blue moves one entry per click; pushing blue closes the list and shows
+  the chosen synth, FX or LFO.
+- **FX screens show LFO modulation** on page 1 too (synth, drum and master FX), e.g. Delay Trio's numbers follow TWIST.
+- **Groups:** bitsy in delay, woof in character, bubbler in both delay and granular.
+- **Heaven's Gates 0.40**: 100 % depth covers a knob's whole range, and it is lighter on the CPU. **Sketch+ 0.40**:
+  lighter on the CPU.
+
+### Fixed
+- WOOF's model and BITSY's pattern knobs change one step per click.
+
 ## 2026-12-02 13:45 — op1r 79
 
 Output `6eb22f14dd1436180747c5c24c98c9bed0145274c69e447f2068dfc4f4e70813` (all plugins)
