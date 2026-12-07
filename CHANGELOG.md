@@ -3,6 +3,23 @@
 Newest first. Each entry lists the changes since the previous push and the output checksum of
 `patch_op1.py` for that version. The input is always the original R246 image.
 
+## 2026-12-07 08:37 — op1r 81
+
+Output `f3b71dbbfaf165705184dd7967803f43d50d99d45a87e76065437f87fe5d016d` (all plugins)
+
+### New
+- **Tape clip editor** (TAPE + scissors on the tape screen): edit the clip under the playhead without loading it whole:
+  select, zoom, scrub, play, jump between peaks; trim, cut (silence), normalize, fade in / out / both (linear,
+  power, log; heard while setting it), zero, reverse, gain, DC, one undo; lift / drop; save the selection as a
+  sampler preset (REC, up to 6 s, with a name).
+- **Clip library**: TAPE + s2 saves the clip under the playhead (up to 90 s) with a name, TAPE + s3 lists them
+  (preview, load into the clipboard, rename, delete), TAPE + s1 reloads the last one; drop places it on the tape.
+- **STEFAN**: Shift + scissors joins two touching clips (green while Shift is held); Shift + s1 / s2 jump to the
+  start / end of the clip under the playhead.
+
+### Improved
+- The tape stops when a USB MIDI update starts arriving.
+
 ## 2026-12-03 17:02 — op1r 80
 
 Output `f9544025cbccda2d0000b9646f38790f4c3c36fb4b2ce79127b63b7a33f60888` (all plugins)

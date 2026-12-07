@@ -115,6 +115,20 @@ with:
   the active track's speed and loop; STOP while stopped returns the active track to its loop in. The tracks feed
   the mixer (levels, pan, meters), the FX2 aux sends and the USB track outputs. Positions, loops, speeds and mutes
   and stopped tracks are kept across power cycles. Same tape data as the stock machine: switch at any time
+- **tape clip editor** (tape screen: hold **TAPE** + **scissors**): the clip under the selected track's playhead,
+  streamed from the tape (long clips work), the tape stops. **Blue** / **green** select, **white** zooms, **red**
+  scrubs (heard), **PLAY** plays the selection (again: pause), **STOP** back to the blue marker, **◄ / ►** jump to the
+  previous / next peak (**Shift**: the last moved marker). **T1** trim, **T2** cut (leaves silence), **T3**
+  normalize, **T4** fade (in / out / both, linear / power / log, heard while you set it); with **Shift**: zero,
+  reverse, gain, DC. **Scissors** undoes the last edit; **lift** / **drop** copy / paste; **REC** saves the selection
+  (up to 6 s) as a sampler preset (name it: blue letter, blue press inserts, green cursor, Shift + green deletes),
+  found under **sampler** in Shift + T1. **TAPE** goes back to the tape
+- **clip library** (tape screen): **TAPE + s2** saves the clip under the playhead (up to 90 s) under a name,
+  **TAPE + s3** opens the library (blue chooses, **PLAY** previews, **T1** loads it into the clipboard, **T2** renames,
+  **T4** deletes), **TAPE + s1** loads the clip loaded last again. A loaded clip is placed with **drop**, as a lifted
+  one. Clips are kept on the OP-1 across projects
+- STEFAN: **Shift + scissors** joins the two touching clips at the playhead (shown green while Shift is held),
+  **Shift + s1** / **s2** jump to the start / end of the clip under the playhead
 - **easy bounce** (by Anthony Berg): lift all four tracks between the loop points (Shift + lift), select a track,
   **Shift + drop**: the four tracks are summed and dropped on that track at the playhead
 - **tape markers**: on the tape screen, press **red** to set a marker at the cursor, **Shift + red** press removes the
@@ -431,7 +445,7 @@ version. The firmware content is still verified identical, and `--accept-recompr
 | | SHA-256 |
 |---|---|
 | input `op1_246.op1` (original R246) | `c5315218f825f143b415ca554516541898abee843d3a236df0b54c04e1fb13a9` |
-| output (reference build, all plugins) | `f9544025cbccda2d0000b9646f38790f4c3c36fb4b2ce79127b63b7a33f60888` (also `python3 patch_op1.py --info`) |
+| output (reference build, all plugins) | `f3b71dbbfaf165705184dd7967803f43d50d99d45a87e76065437f87fe5d016d` (also `python3 patch_op1.py --info`) |
 
 Install the result like any OP-1 update (bootloader update mode). The bootloader is not modified, so the
 original `op1_246.op1` can be flashed back; restore the stock sounds with it, and don't go back to an op1r below 54
