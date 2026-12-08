@@ -4,6 +4,8 @@
 
 ### [Patch OG OP1 Firmware in your browser](https://pcppcp.github.io/op1r/web/)
 
+### [Manual: what op1r adds and how to use it](https://pcppcp.github.io/op1r/docs/)
+
 ## What is this
 
 Turns the original Teenage Engineering OP-1 firmware **R246** (`op1_246.op1`) into a custom firmware
