@@ -1,0 +1,23 @@
+# sidebar sections of the manual (docs/): id = the pages' "section" front matter, in this order
+- id: start
+  title: Getting started
+- id: synths
+  title: Synth engines
+- id: effects
+  title: Effects
+- id: lfos
+  title: LFOs
+- id: sequencers
+  title: Sequencers
+- id: drums
+  title: Drums and samplers
+- id: tape
+  title: Tape
+- id: mixer
+  title: Mixer and audio
+- id: midi
+  title: MIDI and sync
+- id: system
+  title: Keyboard, clock pages, tools
+- id: more
+  title: More

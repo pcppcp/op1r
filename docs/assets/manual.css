@@ -1,0 +1,50 @@
+:root { --bg:#0e0e10; --panel:#16161a; --line:#2a2a31; --text:#e6e6ea; --dim:#9a9aa6;
+        --blue:#4D9EFF; --green:#00ED95; --white:#FFFFFF; --red:#FF3A5D; --lilac:#AEB1DC; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--blue); text-decoration: none; } a:hover { text-decoration: underline; }
+.side { position: fixed; top: 0; bottom: 0; left: 0; width: 270px; overflow-y: auto; background: var(--panel);
+  border-right: 1px solid var(--line); padding: 18px 14px 40px; font-size: 14.5px; }
+.brand { display: block; color: var(--white); font-weight: 700; font-size: 18px; margin: 0 0 16px 4px; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 2px; vertical-align: 1px; }
+.dot.b { background: var(--blue); } .dot.g { background: var(--green); } .dot.w { background: var(--white); } .dot.r { background: var(--red); }
+.side details { margin: 2px 0; } .side summary { cursor: pointer; padding: 4px 6px; border-radius: 6px; color: var(--lilac); font-weight: 600; }
+.side summary a { color: inherit; }
+.side ul { list-style: none; margin: 2px 0 8px; padding-left: 14px; border-left: 1px solid var(--line); }
+.side li a { display: block; padding: 2px 8px; color: var(--dim); border-radius: 5px; }
+.side li a:hover { color: var(--text); background: #1f1f25; text-decoration: none; }
+.side a.cur { color: var(--white) !important; background: #262633; }
+.sidefoot { margin-top: 18px; padding-left: 6px; font-size: 13px; color: var(--dim); }
+main { margin-left: 270px; padding: 28px 48px 60px; }
+article { max-width: 920px; }
+.crumb { font-size: 13px; color: var(--dim); margin-bottom: 4px; } .crumb a { color: var(--dim); }
+h1 { font-size: 30px; margin: 4px 0 18px; } h2 { font-size: 22px; margin-top: 36px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+h3 { font-size: 18px; margin-top: 26px; color: var(--lilac); }
+code { background: #1d1d24; padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+pre { background: #1a1a20; padding: 12px; border-radius: 8px; overflow-x: auto; } pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; margin: 14px 0 20px; font-size: 15px; display: block; overflow-x: auto; }
+th, td { border: 1px solid var(--line); padding: 6px 10px; vertical-align: top; text-align: left; }
+th { background: #1b1b22; color: var(--lilac); }
+img { max-width: 100%; }
+.shot { display: block; width: 480px; max-width: 100%; border-radius: 10px; border: 1px solid var(--line); margin: 10px 0 6px; image-rendering: auto; }
+.cap { color: var(--dim); font-size: 13.5px; margin-top: 0; }
+.k { display: inline-block; padding: 0 7px; border-radius: 10px; font-size: 13px; font-weight: 700; color: #000; line-height: 20px; }
+.k.b { background: var(--blue); } .k.g { background: var(--green); } .k.w { background: var(--white); } .k.r { background: var(--red); }
+.key { display: inline-block; padding: 0 6px; border: 1px solid #555; border-bottom-width: 2px; border-radius: 4px; font-size: 13px; background: #222; color: #ddd; }
+.note { border-left: 3px solid var(--blue); background: #15181f; padding: 8px 14px; border-radius: 0 6px 6px 0; margin: 14px 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; margin: 16px 0; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px; color: var(--text); }
+.card img { width: 100%; border-radius: 6px; display: block; } .card b { display: block; margin: 6px 2px 0; color: var(--white); }
+.card span { display: block; margin: 0 2px 2px; color: var(--dim); font-size: 13px; line-height: 1.35; }
+.card:hover { border-color: var(--blue); text-decoration: none; }
+.pager { display: flex; justify-content: space-between; margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); }
+footer { margin-top: 26px; color: var(--dim); font-size: 13px; }
+.navtoggle, .burger { display: none; }
+@media (max-width: 900px) {
+  .side { transform: translateX(-100%); transition: transform .2s; z-index: 10; }
+  .navtoggle:checked ~ .side { transform: none; }
+  .burger { display: block; position: fixed; top: 10px; left: 10px; z-index: 11; font-size: 22px; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 6px; padding: 0 8px; cursor: pointer; }
+  main { margin-left: 0; padding: 50px 18px; }
+}

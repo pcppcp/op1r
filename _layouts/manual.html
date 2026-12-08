@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · op1r manual</title>
+<link rel="stylesheet" href="{{ '/docs/assets/manual.css' | relative_url }}">
+</head>
+<body>
+<input type="checkbox" id="navtoggle" class="navtoggle">
+<label for="navtoggle" class="burger" aria-label="menu">☰</label>
+<nav class="side">
+  <a class="brand" href="{{ '/docs/' | relative_url }}"><span class="dot b"></span><span class="dot g"></span><span class="dot w"></span><span class="dot r"></span> op1r manual</a>
+  {% assign mpages = site.pages | where_exp: "p", "p.layout == 'manual'" %}
+  {% for s in site.data.manual %}
+    {% assign items = mpages | where: "section", s.id | sort: "order" %}
+    {% assign idx = items | where: "index", true | first %}
+    {% assign open = false %}{% if page.section == s.id %}{% assign open = true %}{% endif %}
+    <details {% if open %}open{% endif %}>
+      <summary>{% if idx %}<a href="{{ idx.url | relative_url }}" {% if page.url == idx.url %}class="cur"{% endif %}>{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}</summary>
+      <ul>
+      {% for p in items %}{% unless p.index %}
+        <li><a href="{{ p.url | relative_url }}" {% if page.url == p.url %}class="cur"{% endif %}>{{ p.title }}</a></li>
+      {% endunless %}{% endfor %}
+      </ul>
+    </details>
+  {% endfor %}
+  <div class="sidefoot"><a href="{{ '/web/' | relative_url }}">Web patcher</a> · <a href="https://github.com/pcppcp/op1r">GitHub</a> · <a href="{{ '/CHANGELOG.html' | relative_url }}">Changelog</a></div>
+</nav>
+<main>
+  <article>
+  {% if page.section and page.index != true %}{% assign sec = site.data.manual | where: "id", page.section | first %}
+  {% assign idx = site.pages | where: "section", page.section | where: "index", true | first %}
+  <div class="crumb">{% if idx %}<a href="{{ idx.url | relative_url }}">{{ sec.title }}</a>{% else %}{{ sec.title }}{% endif %}</div>{% endif %}
+  {{ content }}
+  {% assign mpages = site.pages | where_exp: "p", "p.layout == 'manual'" %}
+  {% assign flat = "" | split: "" %}
+  {% for s in site.data.manual %}{% assign items = mpages | where: "section", s.id | sort: "order" %}{% assign idx = items | where: "index", true %}{% assign rest = items | where_exp: "p", "p.index != true" %}{% assign flat = flat | concat: idx | concat: rest %}{% endfor %}
+  {% for p in flat %}{% if p.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+  <div class="pager">
+    {% if i %}{% assign pi = i | minus: 1 %}{% assign ni = i | plus: 1 %}{% endif %}
+    {% if i and i > 0 %}{% assign prev = flat[pi] %}<a href="{{ prev.url | relative_url }}">← {{ prev.title }}</a>{% else %}<span></span>{% endif %}
+    {% if i %}{% assign nxt = flat[ni] %}{% if nxt %}<a href="{{ nxt.url | relative_url }}">{{ nxt.title }} →</a>{% endif %}{% endif %}
+  </div>
+  <footer>op1r is free software (GPL-3.0-or-later). No Teenage Engineering firmware is included. Something wrong or missing? <a href="https://github.com/pcppcp/op1r/issues">Open an issue</a>.</footer>
+  </article>
+</main>
+</body>
+</html>
