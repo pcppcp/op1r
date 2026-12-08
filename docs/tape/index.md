@@ -20,6 +20,6 @@ slots). All three use the same tape audio: switch any time.
 <a class="card" href="clip-library.html"><div style="height:60px"></div><b>clip library</b><span>Save clips by name and drop them into any project.</span></a>
 <a class="card" href="easy-bounce.html"><div style="height:60px"></div><b>easy bounce</b><span>Sum four tracks onto one.</span></a>
 <a class="card" href="stefan.html"><img src="../images/c/stefan.png" alt=""><b>STEFAN</b><span>Four tracks with their own heads, speeds and loops.</span></a>
-<a class="card" href="else-marie.html"><img src="../images/c/slotmachine.png" alt=""><b>ELSE-MARIE</b><span>12 loop slots of up to 2 minutes.</span></a>
+<a class="card" href="else-marie.html"><img src="../images/c/else_marie_tm2.png" alt=""><b>ELSE-MARIE</b><span>12 loop slots of up to 2 minutes.</span></a>
 <a class="card" href="chop-and-punch.html"><img src="../images/c/chopunch_chop.png" alt=""><b>Chop And Punch</b><span>Juggle the bar and punch in effects from the keyboard.</span></a>
 </div>

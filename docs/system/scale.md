@@ -7,7 +7,7 @@ order: 2
 
 # Scale mode
 
-<img class="shot" src="../images/scale.png" alt="scale mode">
+<img class="shot" src="../images/c/scale.png" alt="scale mode">
 
 Clock page + **T4**:
 

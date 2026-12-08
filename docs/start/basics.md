@@ -49,8 +49,11 @@ too). Its T keys open op1r's pages:
 |---|---|
 | T1 | [resource monitor](../system/monitor.html) |
 | T2 | [USB audio out and the MIDI sequencer switch](../mixer/usb.html) |
-| T3 | **settings**: <span class="k b">blue</span> count-in length, <span class="k g">green</span> [keyboard velocity](../system/velocity.html), <span class="k w">white</span> [tape machine](../tape/stefan.html) |
+| T3 | **settings**: <span class="k b">blue</span> count-in length, <span class="k g">green</span> [keyboard velocity](../system/velocity.html), <span class="k w">white</span> tape machine ([STEFAN](../tape/stefan.html), [ELSE-MARIE](../tape/else-marie.html)) |
 | T4 | [scale mode](../system/scale.html) |
+
+<img class="shot" src="../images/c/settings.png" alt="settings page">
+<p class="cap">The settings page (clock + T3).</p>
 
 ## Saving
 

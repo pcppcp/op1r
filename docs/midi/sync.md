@@ -15,6 +15,10 @@ step falls on the master's downbeat (also after a pause); notes then follow the 
 ## Pulse clock in
 
 <img class="shot" src="../images/c/pulse_page.png" alt="pulse sync page">
+<p class="cap">Tempo page + T2 while following: the tempo from the pulses, a square per pulse, the beat, the level against the trigger.</p>
+
+<img class="shot" src="../images/c/pulse_waiting.png" alt="pulse sync waiting">
+<p class="cap">Waiting for pulses (PPQ 24, manual start, falling edge, level 3).</p>
 
 Follow an analog or modular clock on the **input jack**. On the tempo page set green to a follow mode (SYNC, or PO
 SYNC), and **Shift + white** to the pulses per quarter note: 1, 2, 4, 24 or 48. `PPQ 4` appears above the sync box with

@@ -23,7 +23,7 @@ a firmware update.
 <a class="card" href="tape/"><img src="images/c/clip_editor.png" alt=""><b>Tape</b><span>Punch-in, count-in, markers, STEFAN, ELSE-MARIE, clip editor, Chop And Punch.</span></a>
 <a class="card" href="mixer/"><img src="images/c/mixer_aux.png" alt=""><b>Mixer and audio</b><span>Master FX routing, aux sends, six-channel USB audio.</span></a>
 <a class="card" href="midi/"><img src="images/c/midiseq.png" alt=""><b>MIDI and sync</b><span>CC control, a 4-track MIDI recorder, MIDI and pulse clock sync.</span></a>
-<a class="card" href="system/"><img src="images/scale.png" alt=""><b>Keyboard and tools</b><span>Velocity, scale mode, resource monitor, randomiser, engine+.</span></a>
+<a class="card" href="system/"><img src="images/c/scale.png" alt=""><b>Keyboard and tools</b><span>Velocity, scale mode, resource monitor, randomiser, engine+.</span></a>
 </div>
 
 ## Where to start

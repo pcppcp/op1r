@@ -10,7 +10,7 @@ index: true
 
 <div class="cards">
 <a class="card" href="velocity.html"><div style="height:60px"></div><b>keyboard velocity</b><span>Play the keys at another velocity than 127.</span></a>
-<a class="card" href="scale.html"><img src="../images/scale.png" alt=""><b>scale mode</b><span>Keep the keyboard and stock sequencers in a scale.</span></a>
+<a class="card" href="scale.html"><img src="../images/c/scale.png" alt=""><b>scale mode</b><span>Keep the keyboard and stock sequencers in a scale.</span></a>
 <a class="card" href="monitor.html"><img src="../images/c/sysmon.png" alt=""><b>resource monitor</b><span>CPU, audio load, RAM, disk, MIDI buffers.</span></a>
 <a class="card" href="oblique.html"><div style="height:60px"></div><b>Oblique Strategies</b><span>A card on the clock page.</span></a>
 <a class="card" href="randomiser.html"><img src="../images/tool_randomiser.png" alt=""><b>randomiser</b><span>Random variations of a sound, with undo.</span></a>

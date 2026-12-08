@@ -8,7 +8,7 @@ order: 7
 # STEFAN: four independent tracks
 
 <img class="shot" src="../images/c/stefan.png" alt="STEFAN">
-<p class="cap">Four lanes, each with its own playhead and loop; speed, loop and direction of the active track below.</p>
+<p class="cap">Track 1 active: its number, its head's time, its speed (1x); its clips around the head in blue; below, all four tracks as thin lanes around their own heads.</p>
 
 Settings page (clock + **T3**), white **TAPE**: **STEFAN**. Each of the four tracks gets its own playhead, speed,
 direction, loop, mute and start / stop. Loops of different lengths drift against each other; tracks at different
@@ -27,7 +27,8 @@ speeds play the same recording an octave apart.
 | Shift + scissors | join two touching clips (green while Shift is held) |
 | Shift + s1 / s2 | jump to the start / end of the clip under the playhead |
 
-<img class="shot" src="../images/c/stefan_speeds.png" alt="STEFAN speeds">
+<img class="shot" src="../images/c/stefan_speeds.png" alt="STEFAN track 2">
+<p class="cap">Track 2 at half speed, reversed (1/2x, rev), its own loop in green.</p>
 
 Recording follows the active track's speed and loop; STOP while stopped returns it to its loop in. The tracks feed
 the mixer, the aux sends and the USB track outputs. Positions, loops, speeds, mutes and stopped tracks are kept
