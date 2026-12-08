@@ -23,7 +23,7 @@ point by the sweep amount, so attacks brighten like a real horn. Vibrato fades i
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | start: where the timbre sweep starts |
-| <span class="k g">green</span> | sweep: how far the envelope pushes it |
-| <span class="k w">white</span> | vibrato depth |
-| <span class="k r">red</span> | vibrato rate |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | start: where the timbre sweep starts |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | sweep: how far the envelope pushes it |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | vibrato depth |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | vibrato rate |

@@ -1,0 +1,2 @@
+Key icons: from the hundekraft OP-1 workshop manual (https://github.com/hundekraft/op1-workshop, manual/keys), GPL-3.0.
+2.png .. 8.png: drawn for op1r in the style of 1.png (Iosevka digits, SIL OFL 1.1).

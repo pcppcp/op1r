@@ -22,7 +22,7 @@ Pairs with the JUNI engine; on the master it is stereo, on synth / drum mono.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | MODE: I, II, I+II |
-| <span class="k g">green</span> | DEPTH |
-| <span class="k w">white</span> | TONE: fresh … tired BBD |
-| <span class="k r">red</span> | MIX |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | MODE: I, II, I+II |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | DEPTH |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | TONE: fresh … tired BBD |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | MIX |

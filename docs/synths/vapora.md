@@ -17,16 +17,16 @@ Synth engine · by AiAAAA · plugin file `vapora.op1p`
 ## How it works
 
 Each voice plays two independently phased heads through precomputed PADsynth spectra, so pads are wide and
-alive without a chorus. The screen is the control surface: the scene draws what the knobs do. Hold **Shift** to toggle
+alive without a chorus. The screen is the control surface: the scene draws what the knobs do. Hold <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> to toggle
 the readout with names and values. The 15 factory presets are in op1r-src (`synth_sdk/plugins/vapora/presets`).
 
 ## Controls
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | morph: sound blend and wave movement | character: 14 sound families |
-| <span class="k g">green</span> | thickness: detune / fullness | interval of the second head |
-| <span class="k w">white</span> | brightness | each press cycles the seven suns |
-| <span class="k r">red</span> | motion: modulation depth | speed of the modulation |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | morph: sound blend and wave movement | character: 14 sound families |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | thickness: detune / fullness | interval of the second head |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | brightness | each press cycles the seven suns |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | motion: modulation depth | speed of the modulation |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

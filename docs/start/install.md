@@ -15,7 +15,7 @@ official update file `op1_246.op1`, the patcher adds op1r to it.
 1. Download the official R246 update (`op1_246.op1`) from Teenage Engineering.
 2. Open the [web patcher](../../web/) and drop the file on it. It checks that it is the original R246 image.
 3. Choose which synths and effects to include (all by default) and download the patched file.
-4. Install it like any OP-1 update: switch the OP-1 off, hold **COM** while switching it on (update mode),
+4. Install it like any OP-1 update: switch the OP-1 off, hold <img class="key" src="{{ '/docs/images/keys/COM.png' | relative_url }}" alt="COM" title="COM"> while switching it on (update mode),
    connect it to the computer and copy the file onto the disk that appears. The OP-1 installs it and restarts.
 
 The boot screen then shows `op1r <n>`.
@@ -25,7 +25,7 @@ The boot screen then shows `op1r <n>`.
 An OP-1 that already runs op1r can be updated over USB MIDI:
 
 - **Plugins:** in the web patcher, **Connect OP-1** shows the installed synths and effects. Tick to install, untick
-  to remove; the OP-1 asks before anything changes (**T1** restart and apply, **T2** cancel). See
+  to remove; the OP-1 asks before anything changes (<img class="key" src="{{ '/docs/images/keys/T1.png' | relative_url }}" alt="T1" title="T1"> restart and apply, <img class="key" src="{{ '/docs/images/keys/T2.png' | relative_url }}" alt="T2" title="T2"> cancel). See
   [Plugin files](plugins.html).
 - **Firmware:** the web patcher (or `tools/op1push.py` from op1r-src) stages the changed files while the OP-1 runs;
   the OP-1 then asks to restart and apply them.

@@ -17,7 +17,7 @@ Effect · by pcppcp · plugin file `ente.op1p`
 ## How it works
 
 The detector listens to a source you choose; the gain applies to the FX's own input. Sources: **self** (a
-plain compressor), **t1 – t4** (a tape track before its fader, so a muted "ghost kick" track still triggers), **tape**,
+plain compressor), **t1 – t4** (a tape track before its fader, so a muted "ghost kick" track still triggers), <img class="key" src="{{ '/docs/images/keys/tape.png' | relative_url }}" alt="tape" title="tape">,
 **in** (input), **inst** (on the master: the live instrument), **beat 1/1 … 1/16t** (pumps on the tempo, no audio
 needed).
 
@@ -25,10 +25,10 @@ needed).
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | threshold −48 … 0 dB | attack 0.1 … 50 ms |
-| <span class="k g">green</span> | ratio 1:1 … ∞ (ducking) | makeup 0 … +24 dB |
-| <span class="k w">white</span> | release 20 ms … 1 s | sidechain high-pass |
-| <span class="k r">red</span> | source (one entry per click) | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | threshold −48 … 0 dB | attack 0.1 … 50 ms |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | ratio 1:1 … ∞ (ducking) | makeup 0 … +24 dB |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | release 20 ms … 1 s | sidechain high-pass |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | source (one entry per click) | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.
 

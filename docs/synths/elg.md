@@ -23,7 +23,7 @@ two-pole low-pass, with a slow LFO sweeping the cutoff and drifting the pitch.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | interval of the third voice: unison, fifth, octave, octave + fifth, two octaves |
-| <span class="k g">green</span> | detune, up to ±20 cents |
-| <span class="k w">white</span> | timbre: cutoff and growl |
-| <span class="k r">red</span> | movement: LFO on cutoff and level, pitch drift |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | interval of the third voice: unison, fifth, octave, octave + fifth, two octaves |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | detune, up to ±20 cents |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | timbre: cutoff and growl |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | movement: LFO on cutoff and level, pitch drift |

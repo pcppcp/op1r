@@ -23,7 +23,7 @@ knobs; bubbles, a flame, falling dashes, voice dots and a note display react to 
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | as the stock iter |
-| <span class="k g">green</span> | as the stock iter |
-| <span class="k w">white</span> | as the stock iter |
-| <span class="k r">red</span> | as the stock iter |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | as the stock iter |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | as the stock iter |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | as the stock iter |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | as the stock iter |

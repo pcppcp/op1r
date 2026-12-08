@@ -24,9 +24,9 @@ then self-oscillates. Each knob moves several settings along a tuned path.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | shape: one saw … wide stack | body: osc 3 interval (sub, unison, fifth, octave, sub 2) |
-| <span class="k g">green</span> | cutoff 80 Hz … 12.8 kHz (+ one octave), key tracking | velocity amount |
-| <span class="k w">white</span> | contour: plucks … swells | age: drift and cutoff spread |
-| <span class="k r">red</span> | heat: fuller → resonant → self-oscillating | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | shape: one saw … wide stack | body: osc 3 interval (sub, unison, fifth, octave, sub 2) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | cutoff 80 Hz … 12.8 kHz (+ one octave), key tracking | velocity amount |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | contour: plucks … swells | age: drift and cutoff spread |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | heat: fuller → resonant → self-oscillating | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

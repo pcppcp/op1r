@@ -24,9 +24,9 @@ bars out.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | REGISTER: 008000000 … 888888888 | push the low bars out |
-| <span class="k g">green</span> | PERCUSSION: off, soft 2nd, sharp 3rd, key click | push the middle bars out |
-| <span class="k w">white</span> | DRIVE / CHORUS: scanner vibrato … tube growl | push the high bars out |
-| <span class="k r">red</span> | LESLIE: brake / slow / fast | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | REGISTER: 008000000 … 888888888 | push the low bars out |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | PERCUSSION: off, soft 2nd, sharp 3rd, key click | push the middle bars out |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | DRIVE / CHORUS: scanner vibrato … tube growl | push the high bars out |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | LESLIE: brake / slow / fast | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

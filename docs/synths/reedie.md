@@ -22,7 +22,7 @@ screen.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | breath: player air, also how long the reed takes to speak (20 … 66 ms) |
-| <span class="k g">green</span> | buzz: reed chatter / rasp |
-| <span class="k w">white</span> | bite: lip pressure, loose and breathy … bright and choked |
-| <span class="k r">red</span> | bore: stuffed pipe … clarinet (25 %) … oboe (70 %) … leaky bell |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | breath: player air, also how long the reed takes to speak (20 … 66 ms) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | buzz: reed chatter / rasp |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | bite: lip pressure, loose and breathy … bright and choked |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | bore: stuffed pipe … clarinet (25 %) … oboe (70 %) … leaky bell |

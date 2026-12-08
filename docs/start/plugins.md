@@ -13,7 +13,7 @@ Synth engines, effects, sequencers, drum and sampler types and tools are **plugi
 ## Install and remove
 
 - **Web patcher:** connect the OP-1 (**Connect OP-1**, section 3). It lists the installed plugins; tick to install,
-  untick to remove. The OP-1 asks before anything changes: **T1** restarts and applies, **T2** cancels.
+  untick to remove. The OP-1 asks before anything changes: <img class="key" src="{{ '/docs/images/keys/T1.png' | relative_url }}" alt="T1" title="T1"> restarts and applies, <img class="key" src="{{ '/docs/images/keys/T2.png' | relative_url }}" alt="T2" title="T2"> cancels.
 - **Command line** (op1r-src): `op1push.py --port … --list`, `--files plugins/<name>.op1p`, `--delete plugins/<name>.op1p`.
 
 A plugin is program code with full access to the OP-1: only install plugin files from people you trust.

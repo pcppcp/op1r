@@ -22,7 +22,7 @@ An eight-line feedback delay network; the gate fades the tail after a set time w
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | distance: pre-delay / decay |
-| <span class="k g">green</span> | gate (0 = off) |
-| <span class="k w">white</span> | color |
-| <span class="k r">red</span> | mix |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | distance: pre-delay / decay |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | gate (0 = off) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | color |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | mix |

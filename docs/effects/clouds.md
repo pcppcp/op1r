@@ -24,9 +24,9 @@ the grains keep playing what was there.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | position in the buffer | pitch −24 … +24 semitones |
-| <span class="k g">green</span> | size: grain length | dry / wet |
-| <span class="k w">white</span> | density | reverb |
-| <span class="k r">red</span> | texture: window shape, diffusion above 75 % | FREEZE (latch) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | position in the buffer | pitch −24 … +24 semitones |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | size: grain length | dry / wet |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | density | reverb |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | texture: window shape, diffusion above 75 % | FREEZE (latch) |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

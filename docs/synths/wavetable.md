@@ -23,7 +23,7 @@ go into a four-pole ladder whose drive rises with the resonance.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | wave position |
-| <span class="k g">green</span> | detune, 0 … ±14 cents |
-| <span class="k w">white</span> | cutoff 30 Hz … 16 kHz |
-| <span class="k r">red</span> | resonance (up to self-oscillation) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | wave position |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | detune, 0 … ±14 cents |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | cutoff 30 Hz … 16 kHz |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | resonance (up to self-oscillation) |

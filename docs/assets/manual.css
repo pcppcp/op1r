@@ -48,3 +48,7 @@ footer { margin-top: 26px; color: var(--dim); font-size: 13px; }
     border: 1px solid var(--line); border-radius: 6px; padding: 0 8px; cursor: pointer; }
   main { margin-left: 0; padding: 50px 18px; }
 }
+img.key { height: 1.75em; width: auto; vertical-align: middle; margin: -0.25em 0.05em; border-radius: 3px; }
+img.key.knob { height: 1.6em; }
+td img.key { height: 1.9em; }
+.keycredit { color: var(--dim); font-size: 12px; }

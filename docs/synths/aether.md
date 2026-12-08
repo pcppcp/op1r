@@ -24,10 +24,10 @@ accelerometer. Mono, legato and portamento are the stock play modes.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | pitch range at full tilt, 1 … 24 semitones | dead zone around home, 0 … 10° |
-| <span class="k g">green</span> | timbre: sine … reedy | tilt for the full range, 20 … 60° |
-| <span class="k w">white</span> | vibrato from shaking, 0 … ±½ semitone | vibrato rate 3 … 8 Hz |
-| <span class="k r">red</span> | volume tilt: off … silent at 30° | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | pitch range at full tilt, 1 … 24 semitones | dead zone around home, 0 … 10° |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | timbre: sine … reedy | tilt for the full range, 20 … 60° |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | vibrato from shaking, 0 … ±½ semitone | vibrato rate 3 … 8 Hz |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | volume tilt: off … silent at 30° | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.
 

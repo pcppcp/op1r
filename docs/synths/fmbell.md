@@ -25,10 +25,10 @@ into itself for a rougher, noisier tone.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | ratio: modulator / carrier, 0.5 … 8 in half steps |
-| <span class="k g">green</span> | index: how much the modulator moves the carrier (brightness) |
-| <span class="k w">white</span> | decay of the index: bell-ness |
-| <span class="k r">red</span> | feedback on the modulator |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | ratio: modulator / carrier, 0.5 … 8 in half steps |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | index: how much the modulator moves the carrier (brightness) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | decay of the index: bell-ness |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | feedback on the modulator |
 
 ## Tips
 

@@ -24,9 +24,9 @@ random. A limiter keeps it from clipping.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | source: noise → crackle → chaos → metal (8 steps) | filter LP → BP → HP |
-| <span class="k g">green</span> | feedback | loop spread |
-| <span class="k w">white</span> | destroy: fold → clip → crush | rate crush 1 … 1/32 |
-| <span class="k r">red</span> | hands: random movement, stutter at the top | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | source: noise → crackle → chaos → metal (8 steps) | filter LP → BP → HP |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | feedback | loop spread |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | destroy: fold → clip → crush | rate crush 1 … 1/32 |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | hands: random movement, stutter at the top | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

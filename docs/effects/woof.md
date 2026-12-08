@@ -16,15 +16,15 @@ Effect · by lessavyfav · plugin file `woof.op1p`
 
 ## How it works
 
-Stereo on the master (each side its own chain). A quick tap of Shift latches the Shift row.
+Stereo on the master (each side its own chain). A quick tap of <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> latches the <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> row.
 
 ## Controls
 
-| Encoder | Turn | Press, then turn (page 2) | Shift + turn |
+| Encoder | Turn | Press, then turn (page 2) | <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + turn |
 |---|---|---|---|
-| <span class="k b">blue</span> | model: RUFF, GROWL, BARK, SNARL, HOWL, WHINE, BITE | – | low cut |
-| <span class="k g">green</span> | drive | – | high cut |
-| <span class="k w">white</span> | tone | – | compression |
-| <span class="k r">red</span> | mix | bypass | level −24 … +12 dB |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | model: RUFF, GROWL, BARK, SNARL, HOWL, WHINE, BITE | – | low cut |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | drive | – | high cut |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | tone | – | compression |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | mix | bypass | level −24 … +12 dB |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

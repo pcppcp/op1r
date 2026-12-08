@@ -25,7 +25,7 @@ temperature.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | cooling: coolant low-pass and cooling rate |
-| <span class="k g">green</span> | radiation: noise in the loop, Geiger clicks |
-| <span class="k w">white</span> | rods: rods 2, 3, 4 come in one after another |
-| <span class="k r">red</span> | heat: loop gain, overdrive, heat source |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | cooling: coolant low-pass and cooling rate |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | radiation: noise in the loop, Geiger clicks |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | rods: rods 2, 3, 4 come in one after another |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | heat: loop gain, overdrive, heat source |

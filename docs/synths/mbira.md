@@ -24,9 +24,9 @@ while it swings wide.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | STRIKE: soft thumb … hard nail | RING: 1.6 … 8 s |
-| <span class="k g">green</span> | TINE: wood … steel … glass | DOUBLE: a second tine up to 12 cents sharp |
-| <span class="k w">white</span> | BOX: box resonance and thump | WAH: a hand over the sound hole |
-| <span class="k r">red</span> | BUZZ: bottle caps | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | STRIKE: soft thumb … hard nail | RING: 1.6 … 8 s |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | TINE: wood … steel … glass | DOUBLE: a second tine up to 12 cents sharp |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | BOX: box resonance and thump | WAH: a hand over the sound hole |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | BUZZ: bottle caps | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

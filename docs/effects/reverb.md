@@ -22,7 +22,7 @@ Griesinger topology from Dattorro's paper: four input allpasses into a modulated
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | time: decay |
-| <span class="k g">green</span> | tone: dark … bright |
-| <span class="k w">white</span> | diffusion |
-| <span class="k r">red</span> | mix |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | time: decay |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | tone: dark … bright |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | diffusion |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | mix |

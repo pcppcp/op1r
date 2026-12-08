@@ -23,11 +23,11 @@ home view steps through 32 oscillator setups and 89 presets. **Pressing an encod
 
 ## Controls
 
-| Encoder | Turn | Press, then turn (page 2) | Shift + turn |
+| Encoder | Turn | Press, then turn (page 2) | <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + turn |
 |---|---|---|---|
-| <span class="k b">blue</span> | sound 000 … 120 | advanced view | detune |
-| <span class="k g">green</span> | cutoff | oscillators view (again: next row) | drive |
-| <span class="k w">white</span> | emphasis (resonance; 100 % self-oscillates) | filter view | contour amount |
-| <span class="k r">red</span> | contour: none … plucks … slow swells | contour view | saturation |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | sound 000 … 120 | advanced view | detune |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | cutoff | oscillators view (again: next row) | drive |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | emphasis (resonance; 100 % self-oscillates) | filter view | contour amount |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | contour: none … plucks … slow swells | contour view | saturation |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

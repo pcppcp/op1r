@@ -23,7 +23,7 @@ at the attack and sink into the organ. Vibrato fades in after the attack, with a
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | BLOOD: hollow odd-harmonic organ … dense dark stack |
-| <span class="k g">green</span> | ECLIPSE: bell strike level and length |
-| <span class="k w">white</span> | HAUNTING: vibrato depth and wobble |
-| <span class="k r">red</span> | MOONRISE: vibrato speed, 0.15 … 9 Hz |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | BLOOD: hollow odd-harmonic organ … dense dark stack |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | ECLIPSE: bell strike level and length |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | HAUNTING: vibrato depth and wobble |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | MOONRISE: vibrato speed, 0.15 … 9 Hz |

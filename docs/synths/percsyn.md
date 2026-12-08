@@ -21,9 +21,9 @@ its own pitch. 10 built-in sounds plus up to 16 from a PO-32 transfer recorded i
 
 ## Controls
 
-| Encoder | Turn | Shift + turn |
+| Encoder | Turn | <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + turn |
 |---|---|---|
-| <span class="k b">blue</span> | pitch ±24 semitones | type: built-in, then transferred sounds |
-| <span class="k g">green</span> | length: decays /10 … ×10 | distortion |
-| <span class="k w">white</span> | punch: pitch drop, attack | level ±12 dB |
-| <span class="k r">red</span> | tone: noise filter, EQ | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | pitch ±24 semitones | type: built-in, then transferred sounds |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | length: decays /10 … ×10 | distortion |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | punch: pitch drop, attack | level ±12 dB |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | tone: noise filter, EQ | – |

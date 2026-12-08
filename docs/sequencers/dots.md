@@ -18,15 +18,15 @@ locks.
 
 | Control | Action |
 |---|---|
-| <span class="k b">blue</span> | move the cursor |
-| Shift + <span class="k w">white</span> | select the slot |
-| <span class="k r">red</span> | right: start, left: stop the slot |
-| Shift + <span class="k r">red</span> / Shift + C# | start / stop all |
-| REC | record on / off |
-| press <span class="k r">red</span> | record type: **REC** (step) or **LIVE** |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | move the cursor |
+| <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | select the slot |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | right: start, left: stop the slot |
+| <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> / <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + C# | start / stop all |
+| <img class="key" src="{{ '/docs/images/keys/REC.png' | relative_url }}" alt="REC" title="REC"> | record on / off |
+| press <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | record type: <img class="key" src="{{ '/docs/images/keys/REC.png' | relative_url }}" alt="REC" title="REC"> (step) or **LIVE** |
 
-**Step recording (REC):** a key puts a trigger with that note at the cursor and moves on. Red sets the trigger's
-level, Shift + blue erases while moving, green changes the length, Shift + green fills to the next full row copying
+**Step recording (<img class="key" src="{{ '/docs/images/keys/REC.png' | relative_url }}" alt="REC" title="REC">):** a key puts a trigger with that note at the cursor and moves on. Red sets the trigger's
+level, <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + blue erases while moving, green changes the length, <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + green fills to the next full row copying
 the row above.
 
 **Live recording (LIVE):** while the slot runs, keys are recorded at the playhead, quantised, with the gate taken
@@ -36,7 +36,7 @@ from how long you hold.
 
 ## Trigger parameters
 
-In record mode press <span class="k w">white</span> to choose a parameter, turn <span class="k w">white</span> to set it for the trigger at the cursor:
+In record mode press <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> to choose a parameter, turn <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> to set it for the trigger at the cursor:
 
 | parameter | values |
 |---|---|
@@ -49,12 +49,12 @@ In record mode press <span class="k w">white</span> to choose a parameter, turn 
 | FX1 – FX4 | lock FX knob 1 – 4 to a value for this step |
 | SY1 – SY4 | lock synth engine knob 1 – 4 (synth mode) |
 
-**Lock triggers:** press <span class="k b">blue</span> in record mode on an empty step for a trigger without a note (a hollow square): it only
+**Lock triggers:** press <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> in record mode on an empty step for a trigger without a note (a hollow square): it only
 sets locks. A key on it adds a note.
 
 <img class="shot" src="../images/c/dots_lock.png" alt="dots locks">
 
-Mutes (Shift + G … E, D# all), 4 patterns (Shift + F G A B) and lift / drop / scissors work as on euclid.
+Mutes (<img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + G … E, D# all), 4 patterns (<img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + F G A B) and lift / drop / scissors work as on euclid.
 
 ## Example: a filter that opens on the last beat
 

@@ -24,6 +24,7 @@ order: 1
 - **DAN76 / Rackes**: the reverb's Kali screen, the aether dish
 - **Emilie Gillet** (Mutable Instruments): Clouds, the Elements reverb, Grids, Beads
 - **Robin Schmidt**: Open303 · **Katherine Whitlock**: the Deluge's Digital reverb · **Hermit**: cRSID
+- **Hundekraft**: the key icons in this manual (from the [OP-1 workshop](https://github.com/hundekraft/op1-workshop) manual, GPL-3.0; keys 2 – 8 drawn in its style)
 - **op1hacks**: op1repacker · **Brian Eno and Peter Schmidt**: the Oblique Strategies
 
 Licence: GPL-3.0-or-later with an additional permission to combine with the OP-1 firmware

@@ -22,7 +22,7 @@ legato keeps the air column, as a slur.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | breath: how hard you blow (soft: sine-like and slow; loud: bright and reedy) |
-| <span class="k g">green</span> | growl: centre none, down a hummed growl, up flutter-tongue |
-| <span class="k w">white</span> | bore: brightness of the bell reflection |
-| <span class="k r">red</span> | air: breath noise |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | breath: how hard you blow (soft: sine-like and slow; loud: bright and reedy) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | growl: centre none, down a hummed growl, up flutter-tongue |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | bore: brightness of the bell reflection |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | air: breath noise |

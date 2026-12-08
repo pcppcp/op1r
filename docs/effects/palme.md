@@ -24,9 +24,9 @@ fundamentals forever, so a chord turns into a drone.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | tuning: root C2 … B4 | métallique: palme → gong |
-| <span class="k g">green</span> | sustain 0.25 … 30 s | damping: felt … wire |
-| <span class="k w">white</span> | excite: drive into the strings | spread: detune ±35 cents |
-| <span class="k r">red</span> | mix: dry … strings | LATCH (dampers off) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | tuning: root C2 … B4 | métallique: palme → gong |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | sustain 0.25 … 30 s | damping: felt … wire |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | excite: drive into the strings | spread: detune ±35 cents |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | mix: dry … strings | LATCH (dampers off) |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

@@ -25,10 +25,10 @@ White press opens the sample browser (the sampler presets), as on sampler+.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | position: where in the recording grains start | – |
-| <span class="k g">green</span> | size: grain length | page 2: grain window shape (6 steps) |
-| <span class="k w">white</span> | spray: random spread of the start | sample browser |
-| <span class="k r">red</span> | density: grains per second / overlap | page 2: sample gain 0 … 4× |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | position: where in the recording grains start | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | size: grain length | page 2: grain window shape (6 steps) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | spray: random spread of the start | sample browser |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | density: grains per second / overlap | page 2: sample gain 0 … 4× |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.
 

@@ -8,7 +8,7 @@ index: true
 
 # Sequencers
 
-op1r's sequencers appear in the sequencer list (sequencer key, Shift + the T key as for the stock ones). Each works
+op1r's sequencers appear in the sequencer list (sequencer key, <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + the T key as for the stock ones). Each works
 in synth and drum mode and keeps its own patterns per mode. While one of them is selected its keys are its controls,
 so [scale mode](../system/scale.html) stays out.
 

@@ -23,7 +23,7 @@ starts with extra bend that falls away (envelope), and red mixes in the CZ reson
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | wave: saw → square → pulse → saw-pulse |
-| <span class="k g">green</span> | distortion (DCW): pure cosine … bright |
-| <span class="k w">white</span> | envelope: extra distortion at note start |
-| <span class="k r">red</span> | resonance: the CZ resonant wave |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | wave: saw → square → pulse → saw-pulse |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | distortion (DCW): pure cosine … bright |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | envelope: extra distortion at note start |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | resonance: the CZ resonant wave |

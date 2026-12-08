@@ -17,13 +17,13 @@ Synth engine · by Hermit (cRSID), adaptation Hundekraft · plugin file `sid.op1
 ## How it works
 
 Oscillator and filter primitives and 8580 tables from cRSID by Hermit (Mihaly Horvath). Each voice has three
-oscillators and a resonant low-pass; the stock T2 envelope is the amplitude.
+oscillators and a resonant low-pass; the stock <img class="key" src="{{ '/docs/images/keys/T2.png' | relative_url }}" alt="T2" title="T2"> envelope is the amplitude.
 
 ## Controls
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | mode: triangle, saw, pulse, noise, sync, ring |
-| <span class="k g">green</span> | blend / pulse width / ratio (depends on the mode) |
-| <span class="k w">white</span> | cutoff |
-| <span class="k r">red</span> | resonance |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | mode: triangle, saw, pulse, noise, sync, ring |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | blend / pulse width / ratio (depends on the mode) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | cutoff |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | resonance |

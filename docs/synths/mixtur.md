@@ -25,10 +25,10 @@ play an F-minor undertone chord under C4. Undertones below about 25 Hz fade out,
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | divider A: undertone n (off, 1 … 24) | formant 1: 180 Hz … 4.07 kHz |
-| <span class="k g">green</span> | divider B | formant 2: 500 Hz … 5.66 kHz |
-| <span class="k w">white</span> | divider C | resonance Q 0.7 … 22 |
-| <span class="k r">red</span> | divider D | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | divider A: undertone n (off, 1 … 24) | formant 1: 180 Hz … 4.07 kHz |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | divider B | formant 2: 500 Hz … 5.66 kHz |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | divider C | resonance Q 0.7 … 22 |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | divider D | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.
 

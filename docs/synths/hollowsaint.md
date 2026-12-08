@@ -24,9 +24,9 @@ with a distant bell at the top.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | DRONE: off … rich … dense with sub-octave | drone tuning: FOLLOW or a fixed key C … B |
-| <span class="k g">green</span> | STRINGS: flute-like … nasal … cutting | – |
-| <span class="k w">white</span> | WHEEL BUZZ: smooth … rhythmic … gritty | stroke rate: steady, 1/4, 1/8, 1/8T, 1/16 |
-| <span class="k r">red</span> | CATHEDRAL: dry … hollow … vast, with a bell | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | DRONE: off … rich … dense with sub-octave | drone tuning: FOLLOW or a fixed key C … B |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | STRINGS: flute-like … nasal … cutting | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | WHEEL BUZZ: smooth … rhythmic … gritty | stroke rate: steady, 1/4, 1/8, 1/8T, 1/16 |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | CATHEDRAL: dry … hollow … vast, with a bell | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

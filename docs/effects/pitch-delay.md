@@ -20,11 +20,11 @@ Two crossfaded heads shift each repeat; feedback stacks the shifts into rising a
 
 ## Controls
 
-| Encoder | Turn | Press, then turn (page 2) | Shift + turn |
+| Encoder | Turn | Press, then turn (page 2) | <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + turn |
 |---|---|---|---|
-| <span class="k b">blue</span> | time 1 ms … 1 s | – | – |
-| <span class="k g">green</span> | feedback 0 … 200 % | – | – |
-| <span class="k w">white</span> | pitch 0 … +12 and just intervals | octave −3 … +3 | – |
-| <span class="k r">red</span> | mix | – | loop depth |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | time 1 ms … 1 s | – | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | feedback 0 … 200 % | – | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | pitch 0 … +12 and just intervals | octave −3 … +3 | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | mix | – | loop depth |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

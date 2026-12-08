@@ -9,13 +9,13 @@ order: 2
 
 <img class="shot" src="../images/c/scale.png" alt="scale mode">
 
-Clock page + **T4**:
+Clock page + <img class="key" src="{{ '/docs/images/keys/T4.png' | relative_url }}" alt="T4" title="T4">:
 
 | Encoder | Setting |
 |---|---|
-| <span class="k b">blue</span> | root |
-| <span class="k g">green</span> | scale: major, minor, the church modes, harmonic / melodic minor, pentatonics, blues |
-| <span class="k w">white</span> | mode: **snap** (a key outside the scale plays the scale note below), **white keys** (the scale's degrees on the white keys, C = root), **mute** (keys outside the scale are silent) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | root |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | scale: major, minor, the church modes, harmonic / melodic minor, pentatonics, blues |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | mode: **snap** (a key outside the scale plays the scale note below), **white keys** (the scale's degrees on the white keys, C = root), **mute** (keys outside the scale are silent) |
 
 It applies to the keyboard and the stock sequencers in synth mode, MIDI out included; not in drum mode, and off while
 one of op1r's sequencers is selected (their keys are their controls).

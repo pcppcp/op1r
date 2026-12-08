@@ -24,9 +24,9 @@ The loop can be free or tempo-synced.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | SIZE: longest wall 0.8 … 8 m | LOOP: free 0.5 … 7.6 s or synced 1/16 … 2 bars |
-| <span class="k g">green</span> | SHAPE: cube, golden, bolt, lucier | ABSORB: high loss per generation |
-| <span class="k w">white</span> | ERODE: how hard each pass is filtered | – |
-| <span class="k r">red</span> | MIX | LATCH: new capture (synced: arms it) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | SIZE: longest wall 0.8 … 8 m | LOOP: free 0.5 … 7.6 s or synced 1/16 … 2 bars |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | SHAPE: cube, golden, bolt, lucier | ABSORB: high loss per generation |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | ERODE: how hard each pass is filtered | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | MIX | LATCH: new capture (synced: arms it) |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

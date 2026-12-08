@@ -29,7 +29,7 @@ a firmware update.
 ## Where to start
 
 1. [Install](start/install.html) op1r with the web patcher.
-2. Read [Basics](start/basics.html): the few conventions all op1r pages share (encoder presses, Shift layers, lists).
+2. Read [Basics](start/basics.html): the few conventions all op1r pages share (encoder presses, <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> layers, lists).
 3. Pick something and play: every page here has the controls in a table, and most have a picture of the screen.
 
 <div class="note">The pictures are rendered on a computer from the same screen code that runs on the OP-1. Text that the

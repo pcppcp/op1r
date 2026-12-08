@@ -13,9 +13,9 @@ order: 3
 
 | Encoder | Turn | Press |
 |---|---|---|
-| <span class="k b">blue</span> | chord type (fixed) or stacked from the key and scale | fixed / scale |
-| <span class="k g">green</span> | voicing: close, inversions, drop 2, spread | bass note an octave below |
-| <span class="k w">white</span> | strum: off … 1/8 beat between notes | up / down / random |
-| <span class="k r">red</span> | key (root) | scale: major, minor, dorian, mixolydian |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | chord type (fixed) or stacked from the key and scale | fixed / scale |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | voicing: close, inversions, drop 2, spread | bass note an octave below |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | strum: off … 1/8 beat between notes | up / down / random |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | key (root) | scale: major, minor, dorian, mixolydian |
 
 In drum mode the chord's notes play as pads.

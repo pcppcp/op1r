@@ -25,9 +25,9 @@ and saturates each repeat. **Sync:** turn white past the longest time and it ste
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | age: darker, saturated repeats | heads: 1, 2, 3, dotted, swing |
-| <span class="k g">green</span> | feedback 0 … ~110 % | mix: dry / wet |
-| <span class="k w">white</span> | time 30 ms … 1.45 s, then synced divisions | – |
-| <span class="k r">red</span> | wow & flutter | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | age: darker, saturated repeats | heads: 1, 2, 3, dotted, swing |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | feedback 0 … ~110 % | mix: dry / wet |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | time 30 ms … 1.45 s, then synced divisions | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | wow & flutter | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

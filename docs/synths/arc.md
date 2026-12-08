@@ -24,9 +24,9 @@ and a measured table keeps it in tune at every setting.
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | current μ: clean sine → reedy buzz → relaxation scream | 2nd lamp ratio ½ … 2 (detents at 2/3, 3/4, 1, 5/4, 4/3, 3/2 …) |
-| <span class="k g">green</span> | carbon: asymmetric electrode, even harmonics | coupling: off, beating / locking … chaos |
-| <span class="k w">white</span> | hiss: plasma noise (the pitch wanders at high values) | brightness: key-tracked tilt |
-| <span class="k r">red</span> | strike + sputter: pitch sag on attack, random re-strikes while held | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | current μ: clean sine → reedy buzz → relaxation scream | 2nd lamp ratio ½ … 2 (detents at 2/3, 3/4, 1, 5/4, 4/3, 3/2 …) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | carbon: asymmetric electrode, even harmonics | coupling: off, beating / locking … chaos |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | hiss: plasma noise (the pitch wanders at high values) | brightness: key-tracked tilt |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | strike + sputter: pitch sag on attack, random re-strikes while held | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

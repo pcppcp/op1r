@@ -14,16 +14,16 @@ Synth engine · by Hundekraft (after the OP-1 field's input workflow) · plugin 
 ## How it works
 
 Unlike other engines it has no voices: while it is the current sound it processes the selected input
-continuously (the keyboard does not gate it). **T2** shows a tuner instead of the envelope ("play one note"), with
+continuously (the keyboard does not gate it). <img class="key" src="{{ '/docs/images/keys/T2.png' | relative_url }}" alt="T2" title="T2"> shows a tuner instead of the envelope ("play one note"), with
 blue as the input gain.
 
 ## Controls
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | VOL | VOICE: clean, crunch, lead, bass, fuzz |
-| <span class="k g">green</span> | COMP | – |
-| <span class="k w">white</span> | TONE | – |
-| <span class="k r">red</span> | DRIVE | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | VOL | VOICE: clean, crunch, lead, bass, fuzz |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | COMP | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | TONE | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | DRIVE | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

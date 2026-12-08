@@ -24,10 +24,10 @@ The sum goes into a soft clip whose amount is the drive.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | detune: the second saw against the first (beating) |
-| <span class="k g">green</span> | shape: saw … square |
-| <span class="k w">white</span> | sub: level of the sine one octave below |
-| <span class="k r">red</span> | drive: soft-clip amount |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | detune: the second saw against the first (beating) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | shape: saw … square |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | sub: level of the sine one octave below |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | drive: soft-clip amount |
 
 ## Tips
 

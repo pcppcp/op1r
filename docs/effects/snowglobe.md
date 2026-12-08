@@ -22,7 +22,7 @@ Shake (mix) at the top freezes the tail.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | snowfall: decay |
-| <span class="k g">green</span> | shimmer: octave-up share |
-| <span class="k w">white</span> | globe size |
-| <span class="k r">red</span> | shake: mix (top: freeze) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | snowfall: decay |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | shimmer: octave-up share |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | globe size |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | shake: mix (top: freeze) |

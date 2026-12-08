@@ -10,8 +10,8 @@ order: 9
 **The keyboard plays the tape**, by lessavyfav (tool plugin `chopunch`, GPL-3.0; full manual:
 [lessavyfav/chop-and-punch](https://github.com/lessavyfav/chop-and-punch)).
 
-On the tape screen or the mixer, with the tape playing, **tap key 6** (the tape's chop key; hold it for momentary).
-A window shows the mode. Tap key 6 again to let go: the tape lands where it would have been, so you never lose the
+On the tape screen or the mixer, with the tape playing, **tap <img class="key" src="{{ '/docs/images/keys/6.png' | relative_url }}" alt="key 6" title="key 6">** (the tape's chop key; hold it for momentary).
+A window shows the mode. Tap <img class="key" src="{{ '/docs/images/keys/6.png' | relative_url }}" alt="key 6" title="key 6"> again to let go: the tape lands where it would have been, so you never lose the
 beat. It is off while STEFAN or ELSE-MARIE is on.
 
 <img class="shot" src="../images/c/chopunch_chop.png" alt="Chop And Punch: chop juggler">
@@ -28,16 +28,16 @@ a step in the order pressed.
 | A# | Back (held): each chop backwards |
 | C# / D# | Up / Down: chops in sorted order |
 | E | Latch: chops you let go keep playing |
-| <span class="k r">red</span> (chops held) | width: only the first part … whole … only the last part |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> (chops held) | width: only the first part … whole … only the last part |
 
 ## Punch-in effects
 
 <img class="shot" src="../images/c/chopunch_fx.png" alt="Chop And Punch: FX mode">
 <p class="cap">FX mode: the fist, the effect (Trem) and its value, the four track squares.</p>
 
-Tap **Shift** for FX mode: the keys from low F are 19 effects (Record, Gate, Trem, Fade, Sway, filters, Thick, Thin,
+Tap <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> for FX mode: the keys from low F are 19 effects (Record, Gate, Trem, Fade, Sway, filters, Thick, Thin,
 Wah, Mouth, Phase, Comb, Wobble, Ring, Pitch, Crunch, Grit, Bounce, Ghost, Echo). Two can play at once (the last two
-held). The top four keys are **tracks 1 – 4**: held, Gate, Trem, Fade and Sway work on those tracks only. <span class="k r">red</span> sets the
+held). The top four keys are **tracks 1 – 4**: held, Gate, Trem, Fade and Sway work on those tracks only. <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> sets the
 newest effect's value; a push resets it.
 
 **Record** (low F in FX mode) writes the effects, tracks and turns you play into a loop of 1 – 4 bars that plays back

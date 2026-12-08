@@ -14,11 +14,11 @@ order: 2
 amount and target. At low chaos it is a gentle regular swing; at full chaos the populations boom and crash
 irregularly, never repeating.
 
-| Encoder | Turn | Shift |
+| Encoder | Turn | <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> |
 |---|---|---|
-| <span class="k b">blue</span> | speed | free / sync |
-| <span class="k g">green</span> | chaos: regular … irregular booms | retrigger at note-on |
-| <span class="k w">white</span> | amount of the selected species | |
-| <span class="k r">red</span> | target of the selected species | |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | speed | free / sync |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | chaos: regular … irregular booms | retrigger at note-on |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | amount of the selected species | |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | target of the selected species | |
 
 Press an encoder to select species 1 – 4.

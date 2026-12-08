@@ -9,8 +9,8 @@ index: true
 # Synth engines
 
 Every engine is a plugin file, chosen like a stock engine: press
-**synth**, then **Shift + T1** and pick it from the list. The four encoders are the engine's knobs (T1 page); the
-envelope (T2), FX (T3) and LFO (T4) work as on the stock engines. Many engines have a **page 2**: press an encoder and
+<img class="key" src="{{ '/docs/images/keys/synth.png' | relative_url }}" alt="synth" title="synth">, then <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + <img class="key" src="{{ '/docs/images/keys/T1.png' | relative_url }}" alt="T1" title="T1"> and pick it from the list. The four encoders are the engine's knobs (<img class="key" src="{{ '/docs/images/keys/T1.png' | relative_url }}" alt="T1" title="T1"> page); the
+envelope (<img class="key" src="{{ '/docs/images/keys/T2.png' | relative_url }}" alt="T2" title="T2">), FX (<img class="key" src="{{ '/docs/images/keys/T3.png' | relative_url }}" alt="T3" title="T3">) and LFO (<img class="key" src="{{ '/docs/images/keys/T4.png' | relative_url }}" alt="T4" title="T4">) work as on the stock engines. Many engines have a **page 2**: press an encoder and
 it turns a second value (see [Basics](../start/basics.html)). Sounds remember the engine by name, so they play again
 after the plugin was removed and installed again.
 

@@ -21,9 +21,9 @@ step falls on the master's downbeat (also after a pause); notes then follow the 
 <p class="cap">Waiting for pulses (PPQ 24, manual start, falling edge, level 3).</p>
 
 Follow an analog or modular clock on the **input jack**. On the tempo page set green to a follow mode (SYNC, or PO
-SYNC), and **Shift + white** to the pulses per quarter note: 1, 2, 4, 24 or 48. `PPQ 4` appears above the sync box with
+SYNC), and **<img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + white** to the pulses per quarter note: 1, 2, 4, 24 or 48. `PPQ 4` appears above the sync box with
 a dot per detected pulse. The first pulse starts the OP-1 like MIDI start; two beats without pulses stop it.
 
-Tempo page **T2** is the pulse page: <span class="k b">blue</span> rate, <span class="k g">green</span> start auto / manual, <span class="k w">white</span> edge rise / fall, <span class="k r">red</span> level auto / 1 – 6;
-**Shift + red** listens on both channels or only left / right (then the other stays the input's audio). Use an
+Tempo page <img class="key" src="{{ '/docs/images/keys/T2.png' | relative_url }}" alt="T2" title="T2"> is the pulse page: <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> rate, <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> start auto / manual, <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> edge rise / fall, <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> level auto / 1 – 6;
+**<img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + red** listens on both channels or only left / right (then the other stays the input's audio). Use an
 attenuator for 5 – 10 V modular clocks.

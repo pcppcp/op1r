@@ -8,7 +8,7 @@ index: true
 
 # LFOs
 
-Choose an LFO on the LFO page (synth or drum, **T4**) with **Shift + T4**, as a stock LFO. op1r adds:
+Choose an LFO on the LFO page (synth or drum, <img class="key" src="{{ '/docs/images/keys/T4.png' | relative_url }}" alt="T4" title="T4">) with <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + <img class="key" src="{{ '/docs/images/keys/T4.png' | relative_url }}" alt="T4" title="T4">, as a stock LFO. op1r adds:
 
 <div class="cards">
 <a class="card" href="quad.html"><img src="../images/c/quad.png" alt=""><b>quad</b><span>Four LFOs in one slot, each with its own target, waveform, type and sync.</span></a>

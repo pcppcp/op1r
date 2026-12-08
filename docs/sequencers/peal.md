@@ -15,8 +15,8 @@ order: 7
 
 | Encoder | Turn | Press |
 |---|---|---|
-| <span class="k b">blue</span> | method: Plain Hunt, Plain Bob, Grandsire, Stedman | handstroke gap on / off |
-| <span class="k g">green</span> | rate (one bell per step) | "That's all": stop at the next rounds |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | method: Plain Hunt, Plain Bob, Grandsire, Stedman | handstroke gap on / off |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | rate (one bell per step) | "That's all": stop at the next rounds |
 
-**Shift + keys** latch the peal; a new chord changes the bells at the next row. The extent counter shows how many of
+**<img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + keys** latch the peal; a new chord changes the bells at the next row. The extent counter shows how many of
 the possible rows have rung; ROUNDS when they come round.

@@ -8,8 +8,8 @@ index: true
 
 # Effects
 
-Effects work on the synth FX (T3), the drum FX and as **master FX** (mixer). Choose one with **Shift + T3** like a stock effect. Most have a page 2 (encoder
-press) or a Shift layer. On the master some are stereo; the rest process the mono sum. See also
+Effects work on the synth FX (<img class="key" src="{{ '/docs/images/keys/T3.png' | relative_url }}" alt="T3" title="T3">), the drum FX and as **master FX** (mixer). Choose one with <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + <img class="key" src="{{ '/docs/images/keys/T3.png' | relative_url }}" alt="T3" title="T3"> like a stock effect. Most have a page 2 (encoder
+press) or a <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> layer. On the master some are stereo; the rest process the mono sum. See also
 [FX2 routing](../mixer/fx2.html) for what the master FX processes.
 
 <div class="cards">

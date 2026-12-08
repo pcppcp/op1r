@@ -23,9 +23,9 @@ the newest key still held, legato, without restarting the filter envelope. From
 
 ## Controls
 
-| Encoder | Turn | Shift + turn |
+| Encoder | Turn | <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + turn |
 |---|---|---|
-| <span class="k b">blue</span> | cutoff, 20 Hz … 14 kHz (2/3 key tracking) | wave: saw → saw + sub → square + sub → narrow pulse |
-| <span class="k g">green</span> | resonance (the bass stays) | detune of oscillator 2: 0 … 25 cents, a fifth, an octave |
-| <span class="k w">white</span> | env: how far the filter envelope opens, 0 … 6 octaves | filter decay 5 ms … 2 s |
-| <span class="k r">red</span> | drive | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | cutoff, 20 Hz … 14 kHz (2/3 key tracking) | wave: saw → saw + sub → square + sub → narrow pulse |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | resonance (the bass stays) | detune of oscillator 2: 0 … 25 cents, a fifth, an octave |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | env: how far the filter envelope opens, 0 … 6 octaves | filter decay 5 ms … 2 s |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | drive | – |

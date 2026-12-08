@@ -22,7 +22,7 @@ Foam moves from a 12 ms chorus without feedback to a 1 ms flanger with 85 % feed
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | spin: LFO rate 0.05 … 8 Hz |
-| <span class="k g">green</span> | depth |
-| <span class="k w">white</span> | foam: chorus … flanger |
-| <span class="k r">red</span> | door: mix |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | spin: LFO rate 0.05 … 8 Hz |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | depth |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | foam: chorus … flanger |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | door: mix |

@@ -20,11 +20,11 @@ Part of ESC_CODE's Delay Trio, after Tom Erbe's SoundHack +delay.
 
 ## Controls
 
-| Encoder | Turn | Press, then turn (page 2) | Shift + turn |
+| Encoder | Turn | Press, then turn (page 2) | <img class="key" src="{{ '/docs/images/keys/Shift.png' | relative_url }}" alt="Shift" title="Shift"> + turn |
 |---|---|---|---|
-| <span class="k b">blue</span> | time 1 ms … 1 s | – | LFO rate |
-| <span class="k g">green</span> | feedback 0 … 200 % | – | LFO depth |
-| <span class="k w">white</span> | filter | resonance | LFO shape: sine, tri, square, up, down, rand |
-| <span class="k r">red</span> | mix | FREEZE | LFO phase |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | time 1 ms … 1 s | – | LFO rate |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | feedback 0 … 200 % | – | LFO depth |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | filter | resonance | LFO shape: sine, tri, square, up, down, rand |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | mix | FREEZE | LFO phase |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

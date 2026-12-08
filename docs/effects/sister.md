@@ -22,7 +22,7 @@ Macro knobs move smoothly between the three characters.
 
 | Encoder | Turn |
 |---|---|
-| <span class="k b">blue</span> | SPACE: chapel … cathedral |
-| <span class="k g">green</span> | VOICE: choir … pipes |
-| <span class="k w">white</span> | SWELL: forward … reversed |
-| <span class="k r">red</span> | MIX |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | SPACE: chapel … cathedral |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | VOICE: choir … pipes |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | SWELL: forward … reversed |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | MIX |

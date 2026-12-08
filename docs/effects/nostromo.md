@@ -23,9 +23,9 @@ HIFI, STD and LOFI clocks with 224-style 12-bit converters. The screen draws the
 
 | Encoder | Turn | Press, then turn (page 2) |
 |---|---|---|
-| <span class="k b">blue</span> | mid decay (RT60 above 700 Hz) | bass decay (below 700 Hz) |
-| <span class="k g">green</span> | treble decay: damping 500 Hz … 16 kHz | clock: HIFI / STD / LOFI |
-| <span class="k w">white</span> | pre-delay 0 … 500 ms (LOFI: the clock) | program 1 … 27 |
-| <span class="k r">red</span> | mix | – |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-b.png' | relative_url }}" alt="blue encoder" title="blue encoder"> | mid decay (RT60 above 700 Hz) | bass decay (below 700 Hz) |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-g.png' | relative_url }}" alt="green encoder" title="green encoder"> | treble decay: damping 500 Hz … 16 kHz | clock: HIFI / STD / LOFI |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-w.png' | relative_url }}" alt="white encoder" title="white encoder"> | pre-delay 0 … 500 ms (LOFI: the clock) | program 1 … 27 |
+| <img class="key knob" src="{{ '/docs/images/keys/knob-o.png' | relative_url }}" alt="red encoder" title="red encoder"> | mix | – |
 
 Press an encoder to switch that knob between its page-1 and page-2 value; page-2 values are saved with the sound.

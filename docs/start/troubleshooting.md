@@ -19,7 +19,7 @@ It is skipped on the next boot automatically. Remove or update it with the web p
 
 ## Back to stock
 
-Flash the original `op1_246.op1` (update mode: hold COM while switching on). The bootloader is untouched, so this
+Flash the original `op1_246.op1` (update mode: hold <img class="key" src="{{ '/docs/images/keys/COM.png' | relative_url }}" alt="COM" title="COM"> while switching on). The bootloader is untouched, so this
 always works. It also restores the stock sounds.
 
 ## Reporting
