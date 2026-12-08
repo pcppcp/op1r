@@ -3,6 +3,32 @@
 Newest first. Each entry lists the changes since the previous push and the output checksum of
 `patch_op1.py` for that version. The input is always the original R246 image.
 
+## 2026-12-08 09:38 — op1r 82
+
+Output `00a7f245e94ade69627b91b6885519e54d25325a1f5c9f35e01775af4f1405be` (all plugins)
+
+### New
+- **Chop And Punch** (by lessavyfav, 0.25): tap key 6 on the tape screen or the mixer with the tape playing and the
+  keyboard plays the tape: 16 chops of the bar under the head taking turns on the grid, lengths, Back, Up / Down and
+  Latch; Shift for 19 punch-in effects on the whole mix or single tracks, and a loop that records them. Let go and
+  the tape lands where it would have been. Off while STEFAN is on.
+- **CROSS** synth (by Bomb-X): its second targets are on Shift + turn.
+- **Quad LFO Shift page 2**: hold Shift, then < / > switch between the Shift table and a page with a rate
+  multiplier (/256 .. x4, free and synced: cycles up to minutes or 1024 bars) and a polarity (- / +- / +) per LFO
+  (synth and drum; the master keeps its own). Two dots above T4 show the page. Saved with the sound.
+
+### Improved
+- Quad LFO: values in the stock font; on the Lorenz waveforms turning blue right raises R.
+- Mixer aux sends: the knobs are drawn like the pan knobs, in the same colours.
+- STEFAN: the lanes move smoothly while the heads move.
+- Bitsy 0.8, Woof 0.16, Heaven's Gates 0.44, Sketch+ 0.41: dim text easier to read.
+- Plugins: tool plugins can take encoder turns, run an audio block and draw on the tape screen; a tool too big for
+  the main heap is loaded into the second one.
+
+### Fixed
+- Scale mode: a key could stop releasing its note (e.g. F after an octave change or a synth / drum switch while
+  held); it now recovers as soon as no synth note is held.
+
 ## 2026-12-07 08:37 — op1r 81
 
 Output `f3b71dbbfaf165705184dd7967803f43d50d99d45a87e76065437f87fe5d016d` (all plugins)
