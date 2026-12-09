@@ -2,7 +2,7 @@
 layout: manual
 title: "Chop And Punch"
 section: tape
-order: 9
+order: 11
 ---
 
 # Chop And Punch

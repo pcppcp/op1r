@@ -34,6 +34,6 @@ CC = key code + 5 as in the OP-1's CTRL mode; value ≥ 64 press, <img class="ke
 | 33 – 36 | drum engine of the target pad | 78 – 81 | drum envelope |
 | 37 | drum target pad | 102 – 105 / 106 – 109 | track 1 – 4 volume / pan |
 | 40 – 43 / 44 – 46 | synth FX / page 2 | 110 – 113 / 114 – 117 | mute / aux send |
-| | | 118 | tape input level |
+| | | 118 / 119 | tape input level / scenes crossfader |
 
 A switched-off FX or LFO ignores its CCs.

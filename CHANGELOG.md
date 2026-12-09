@@ -3,6 +3,22 @@
 Newest first. Each entry lists the changes since the previous push and the output checksum of
 `patch_op1.py` for that version. The input is always the original R246 image.
 
+## 2026-12-09 23:06 — op1r 83
+
+Output `7450e06366a995342ccdbbb61ea0e0bab08b8a1c37f4641282cb436d3dcae006` (all plugins)
+
+### New
+- **Scenes** (Octatrack style): 16 global scenes of mixer and master values, two at a time (A, B) with a crossfader.
+  In the mixer hold M1 (A) or M2 (B) and turn: track volume, Shift + turn pan (or aux send), EQ low / mid / high
+  on T2, the master FX knobs on T3; only the scene changes, the page shows its values while held. On the tape screen
+  hold M1 / M2 to jump to a scene; Shift + M1 opens the scene popup: blue = the crossfader (Shift: fine steps),
+  green / white pick scene A / B, Shift + green / white press clears it. M1 / M2 held + lift / drop / scissors copy,
+  paste and cut a scene (also on STEFAN and ELSE-MARIE). MIDI CC 119 on the params channel moves the crossfader, with or without the popup.
+  M1 / M2 do this instead of the stock mixer tricks.
+
+### Fixed
+- Short notes over the tape screen (e.g. Chop And Punch) showed the previous text when two came one after another.
+
 ## 2026-12-08 09:38 — op1r 82
 
 Output `00a7f245e94ade69627b91b6885519e54d25325a1f5c9f35e01775af4f1405be` (all plugins)
