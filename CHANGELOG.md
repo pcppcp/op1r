@@ -3,6 +3,34 @@
 Newest first. Each entry lists the changes since the previous push and the output checksum of
 `patch_op1.py` for that version. The input is always the original R246 image.
 
+## 2026-12-16 11:12 — op1r 84
+
+Output `f187f56071b787879814756ebfa79eccc46599e68103d651bce46df6729f42cf` (all plugins)
+
+### New
+- **Scenes for the sound:** scenes now also hold synth values (engine incl. page 2 of plugin engines, envelope, FX
+  incl. page 2, LFO) and drum values (envelope, FX, LFO). They apply to whatever sound / kit is active; the popup's
+  second page (blue push) shows the instrument you used last.
+- **Scene assignment with COM + M1 / M2:** hold COM and tap M1 (scene A) or M2 (scene B); a box in the middle shows
+  the scene ("A 03"). Turning knobs changes only the scene, the pages show its values, the keyboard picks the scene
+  (white keys 1 – 14, the last two black keys 15 / 16), lift / drop / scissors copy / paste / cut it. Shift and the
+  encoder presses keep it on; any other key only ends it. M1 / M2 alone are stock again in the mixer, synth and drum.
+- MIDI CC 85 / 86 (params channel) pick scene A / B.
+- **Tape backup:** in disk mode the drive has the tape's clip list as `tape.db`; `tools/op1tape.py backup DRIVE OUT`
+  (op1r-src) copies only the recorded clips and can render the four tracks as WAVs.
+- **Delayed / Pitch Delay** (ESC Delay Trio 1.1.0): turn TIME past 1 s for tempo sync (1/32 … 2/1).
+
+### Improved
+- **ELSE-MARIE:** slots load their audio further ahead (two chunks instead of one), the most urgent first, from a
+  larger cache; the slot page draws about 4x faster (CPU with 12 slots playing ~80 % -> ~40 %).
+- ESC Delay Trio DSP updates (Bubbler's faster grains, Delayed's freeze, Pitch Delay's lighter steady state).
+- **Chop And Punch 0.28** (by lessavyfav): Order and 2x keys, chops from the tape's bar line, loop length with push +
+  turn of orange, saved orange settings, timing fixes.
+
+### Fixed
+- **Disk mode on Linux:** the drive no longer hangs when Linux probes it (SMART / cache commands R246 does not know);
+  it mounts like on macOS.
+
 ## 2026-12-09 23:06 — op1r 83
 
 Output `7450e06366a995342ccdbbb61ea0e0bab08b8a1c37f4641282cb436d3dcae006` (all plugins)
